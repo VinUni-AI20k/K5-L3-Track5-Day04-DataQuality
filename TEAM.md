@@ -6,9 +6,9 @@
 
 ## Thành viên
 
-Điền một dòng cho mỗi thành viên. Cột "Phần việc trước Ngày 5" chia bốn mảng: quy tắc SQL, SLA, lineage cột, hợp đồng và charter.
+Điền một dòng cho mỗi thành viên. Trong cột Phân công, ghi phần việc trước Ngày 5 theo bốn mảng: quy tắc SQL, SLA, lineage cột, hợp đồng và charter.
 
-| STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc trước Ngày 5 |
+| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |
@@ -33,4 +33,4 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**
 
-Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
+Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork.
